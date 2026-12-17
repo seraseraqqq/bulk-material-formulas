@@ -1,0 +1,27 @@
+{
+  "name": "bulk-material-formulas",
+  "version": "1.0.0",
+  "description": "Zero-dependency engineering formulas for CMU blocks, Sonotube & post-hole concrete bags, bulk aggregate densities, and USDA Doyle/Scribner/International 1/4-inch log scale rules.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "homepage": "https://bulkcalc.org/",
+  "keywords": [
+    "cinder-block",
+    "cmu",
+    "sonotube",
+    "concrete-calculator",
+    "post-hole",
+    "board-foot",
+    "doyle-log-rule",
+    "scribner",
+    "bulk-density",
+    "landscaping"
+  ],
+  "license": "MIT"
+}
